@@ -9,9 +9,9 @@
 # --- 0. Directorio y librerías -----------------------------------------------
 
 # CAMBIAR esta ruta a la carpeta donde están los archivos de datos
-# RUTA_DATOS <- "/Users/juanruedaarango/Desktop/X/Macro LP/Hechos_Estilizados/Datos"
+RUTA_DATOS <- "/Users/juanruedaarango/Desktop/X/Macro LP/Hechos_Estilizados/Datos"
 
-# setwd(RUTA_DATOS)
+setwd(RUTA_DATOS)
 
 if (!require("pacman")) install.packages("pacman")
 pacman::p_load(readxl, dplyr, readr, tidyr, stringr, janitor, writexl)

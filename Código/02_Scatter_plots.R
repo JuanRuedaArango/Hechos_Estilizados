@@ -12,9 +12,9 @@ if (!require("pacman")) install.packages("pacman")
 pacman::p_load(ggplot2, ggrepel, dplyr, purrr, readr, scales, patchwork)
 
 # Ajustar ruta
-# RUTA_DATOS    <- "/Users/juanruedaarango/Desktop/X/Macro LP/Hechos_Estilizados/Datos"
-# RUTA_GRAFICAS <- file.path(RUTA_DATOS, "Graficas")
-# dir.create(RUTA_GRAFICAS, showWarnings = FALSE)
+RUTA_DATOS    <- "/Users/juanruedaarango/Desktop/X/Macro LP/Hechos_Estilizados/Datos"
+RUTA_GRAFICAS <- file.path(RUTA_DATOS, "Graficas")
+dir.create(RUTA_GRAFICAS, showWarnings = FALSE)
 
 df_raw <- read_csv(file.path(RUTA_DATOS, "Bases", "base_municipios_2022.csv"),
                    show_col_types = FALSE)
